@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ScholaPro – Quiz Setup</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;500;600;700&family=DM+Serif+Display:ital@0;1&display=swap" rel="stylesheet">
+</head>
+<body class="app-page">
+
+  <header class="topbar">
+    <div class="topbar-logo">🎓 Schola<span class="dot">Pro</span></div>
+    <div class="topbar-right">
+      <button class="btn btn-ghost btn-sm" onclick="window.location.href='dashboard.html'">← Dashboard</button>
+      <button class="btn btn-ghost btn-sm" onclick="logout()">Sign Out</button>
+    </div>
+  </header>
+
+  <div class="screen-header">
+    <h2>⏱ Revision Quiz Setup</h2>
+    <p>Configure your quiz session</p>
+  </div>
+
+  <main class="quiz-setup-body fade-in">
+
+    <!-- Step 1: Time -->
+    <div class="setup-step">
+      <h3>Step 1 — Choose Duration</h3>
+      <div class="time-options">
+        <div class="time-opt" onclick="selectTime(10, this)">
+          <span class="big">10</span>
+          <span class="sm">Minutes</span>
+          <span class="q-hint">~5 questions</span>
+        </div>
+        <div class="time-opt" onclick="selectTime(20, this)">
+          <span class="big">20</span>
+          <span class="sm">Minutes</span>
+          <span class="q-hint">~10 questions</span>
+        </div>
+        <div class="time-opt" onclick="selectTime(60, this)">
+          <span class="big">60</span>
+          <span class="sm">Minutes</span>
+          <span class="q-hint">~20 questions</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Step 2: Subject -->
+    <div class="setup-step">
+      <h3>Step 2 — Choose Subject</h3>
+      <div class="subject-options" id="subject-options"></div>
+    </div>
+
+    <!-- Step 3: Difficulty (optional) -->
+    <div class="setup-step">
+      <h3>Step 3 — Difficulty Level</h3>
+      <div class="difficulty-options">
+        <div class="diff-opt selected" onclick="selectDiff('easy', this)">
+          <span class="diff-icon">🌱</span>
+          <span class="diff-name">Easy</span>
+          <span class="diff-desc">Foundation level</span>
+        </div>
+        <div class="diff-opt" onclick="selectDiff('medium', this)">
+          <span class="diff-icon">🔥</span>
+          <span class="diff-name">Medium</span>
+          <span class="diff-desc">Standard exam level</span>
+        </div>
+        <div class="diff-opt" onclick="selectDiff('hard', this)">
+          <span class="diff-icon">⚡</span>
+          <span class="diff-name">Hard</span>
+          <span class="diff-desc">Challenge yourself</span>
+        </div>
+      </div>
+    </div>
+
+    <button class="btn btn-start-quiz" id="start-quiz-btn" onclick="startQuiz()" disabled>
+      Generate AI Quiz →
+    </button>
+  </main>
+
+  <script src="../js/config.js"></script>
+  <script src="../js/api.js"></script>
+  <script src="../js/quiz-setup.js"></script>
+</body>
+</html>

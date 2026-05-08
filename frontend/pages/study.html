@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ScholaPro – Study Materials</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;500;600;700&family=DM+Serif+Display:ital@0;1&display=swap" rel="stylesheet">
+</head>
+<body class="app-page">
+
+  <header class="topbar">
+    <div class="topbar-logo">🎓 Schola<span class="dot">Pro</span></div>
+    <div class="topbar-right">
+      <button class="btn btn-ghost btn-sm" onclick="window.location.href='dashboard.html'">← Dashboard</button>
+      <button class="btn btn-ghost btn-sm" onclick="logout()">Sign Out</button>
+    </div>
+  </header>
+
+  <div class="screen-header">
+    <h2>📘 Study Materials</h2>
+    <p>Browse videos, notes and resources for your grade</p>
+  </div>
+
+  <main class="study-body fade-in">
+    <!-- Subject Tabs -->
+    <div class="subject-tabs" id="subject-tabs"></div>
+
+    <!-- Resource Type Filter -->
+    <div class="filter-row">
+      <button class="filter-btn active" onclick="filterResources('all', this)">All</button>
+      <button class="filter-btn" onclick="filterResources('video', this)">▶ Videos</button>
+      <button class="filter-btn" onclick="filterResources('material', this)">📄 Materials</button>
+      <button class="filter-btn" onclick="filterResources('resource', this)">📎 Resources</button>
+    </div>
+
+    <!-- Resources Grid -->
+    <div class="resources-grid" id="resources-grid"></div>
+  </main>
+
+  <script src="../js/config.js"></script>
+  <script src="../js/api.js"></script>
+  <script src="../js/study.js"></script>
+</body>
+</html>

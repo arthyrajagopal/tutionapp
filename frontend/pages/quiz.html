@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ScholaPro – Quiz</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;500;600;700&family=DM+Serif+Display:ital@0;1&display=swap" rel="stylesheet">
+</head>
+<body class="app-page quiz-active">
+
+  <!-- Quiz Top Bar -->
+  <header class="quiz-topbar">
+    <div class="quiz-timer" id="quiz-timer">⏱ 10:00</div>
+    <div class="quiz-progress-wrap">
+      <div class="quiz-prog-text" id="quiz-prog-text">Question 1 of 5</div>
+    </div>
+    <button class="btn btn-ghost btn-sm btn-danger-hover" onclick="exitQuiz()">✕ Exit</button>
+  </header>
+
+  <!-- Progress Bar -->
+  <div class="progress-bar-wrap">
+    <div class="progress-bar-fill" id="quiz-progress-bar" style="width:0%"></div>
+  </div>
+
+  <!-- Quiz Content -->
+  <main class="quiz-body fade-in">
+    <div id="quiz-content">
+      <!-- Loading state shown first -->
+      <div class="loading-indicator" id="loading-state">
+        <div class="spinner"></div>
+        <p id="loading-text">AI is generating your questions…</p>
+      </div>
+    </div>
+  </main>
+
+  <script src="../js/config.js"></script>
+  <script src="../js/api.js"></script>
+  <script src="../js/quiz.js"></script>
+</body>
+</html>

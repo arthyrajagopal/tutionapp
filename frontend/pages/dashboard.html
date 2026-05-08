@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ScholaPro – Dashboard</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;500;600;700&family=DM+Serif+Display:ital@0;1&display=swap" rel="stylesheet">
+</head>
+<body class="app-page">
+
+  <!-- TOP BAR -->
+  <header class="topbar">
+    <div class="topbar-logo">
+      🎓 Schola<span class="dot">Pro</span>
+      <span class="badge" id="grade-badge">Grade 10</span>
+    </div>
+    <div class="topbar-right">
+      <div class="user-chip">
+        <div class="user-avatar" id="user-avatar">ST</div>
+        <span id="user-name-display">Student</span>
+      </div>
+      <button class="btn btn-ghost btn-sm" onclick="logout()">Sign Out</button>
+    </div>
+  </header>
+
+  <!-- MAIN CONTENT -->
+  <main class="dash-body fade-in">
+
+    <!-- Welcome Banner -->
+    <div class="welcome-banner">
+      <div>
+        <h2>Welcome back, <span id="welcome-name">Student</span>! 👋</h2>
+        <p>Ready to learn something new today?</p>
+      </div>
+      <div class="grade-pill" id="grade-pill">Grade 10</div>
+    </div>
+
+    <!-- Stats Row -->
+    <div class="stats-row">
+      <div class="stat-card">
+        <div class="stat-num gold" id="stat-quizzes">0</div>
+        <div class="stat-lbl">Quizzes Done</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-num teal" id="stat-avg">—</div>
+        <div class="stat-lbl">Avg Score</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-num violet" id="stat-subjects">5</div>
+        <div class="stat-lbl">Subjects</div>
+      </div>
+    </div>
+
+    <!-- Action Cards -->
+    <div class="section-title">Choose what to do</div>
+    <div class="cards-grid">
+      <div class="main-card card-study" onclick="window.location.href='study.html'">
+        <div class="card-icon">📘</div>
+        <h3>Student Study</h3>
+        <p>Videos, notes, and resources tailored for your grade. Learn at your own pace.</p>
+        <div class="card-cta teal-text">Browse Materials →</div>
+      </div>
+      <div class="main-card card-quiz" onclick="window.location.href='quiz-setup.html'">
+        <div class="card-icon">⏱</div>
+        <h3>Revision Quiz</h3>
+        <p>Test yourself with AI-generated questions. Choose your time and subject.</p>
+        <div class="card-cta gold-text">Start Revision →</div>
+      </div>
+    </div>
+
+    <!-- Recent Activity -->
+    <div class="section-title" style="margin-top:2rem">Recent Activity</div>
+    <div id="recent-activity" class="activity-list">
+      <div class="empty-state">No quizzes taken yet. Start your first revision! 🚀</div>
+    </div>
+
+  </main>
+
+  <script src="js/config.js"></script>
+  <script src="js/api.js"></script>
+  <script src="js/dashboard.js"></script>
+</body>
+</html>

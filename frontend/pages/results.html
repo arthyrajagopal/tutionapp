@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ScholaPro – Results</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;500;600;700&family=DM+Serif+Display:ital@0;1&display=swap" rel="stylesheet">
+</head>
+<body class="app-page">
+
+  <header class="topbar">
+    <div class="topbar-logo">🎓 Schola<span class="dot">Pro</span></div>
+    <div class="topbar-right">
+      <button class="btn btn-ghost btn-sm" onclick="window.location.href='dashboard.html'">Home</button>
+    </div>
+  </header>
+
+  <main class="results-body fade-in">
+    <div class="results-emoji" id="results-emoji">🎯</div>
+
+    <div class="score-circle">
+      <div class="big-score" id="final-score">0</div>
+      <div class="out-of" id="final-out">out of 0</div>
+    </div>
+
+    <h2 class="score-label" id="score-label">Great job!</h2>
+    <p class="score-sub" id="score-sub">Keep revising to improve further.</p>
+
+    <div class="results-stats">
+      <div class="r-stat">
+        <div class="r-num green" id="r-correct">0</div>
+        <div class="r-lbl">Correct</div>
+      </div>
+      <div class="r-stat">
+        <div class="r-num red" id="r-wrong">0</div>
+        <div class="r-lbl">Wrong</div>
+      </div>
+      <div class="r-stat">
+        <div class="r-num gold" id="r-pct">0%</div>
+        <div class="r-lbl">Score</div>
+      </div>
+    </div>
+
+    <!-- Review Section -->
+    <div class="review-section">
+      <h3>Review Answers</h3>
+      <div id="review-list"></div>
+    </div>
+
+    <div class="results-actions">
+      <button class="btn btn-teal" onclick="window.location.href='quiz-setup.html'">Try Again</button>
+      <button class="btn btn-ghost" onclick="window.location.href='dashboard.html'">Back to Home</button>
+    </div>
+  </main>
+
+  <script src="../js/config.js"></script>
+  <script src="../js/api.js"></script>
+  <script src="../js/results.js"></script>
+</body>
+</html>
